@@ -1,0 +1,1 @@
+https://medium.com/@danrschlosser/the-polish-checklist-for-web-developers-5b190b8b6851#.tmzc0l6ws
