@@ -9,6 +9,9 @@ http://alvarotrigo.com/fullPage/
 Typing Library
 http://www.mattboldt.com/demos/typed-js/
 
+Carousel
+http://kenwheeler.github.io/slick/
+
 Code Syntax Highlighter
 http://prismjs.com/index.html
 
