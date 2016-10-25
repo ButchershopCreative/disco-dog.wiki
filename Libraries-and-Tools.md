@@ -20,3 +20,6 @@ http://www.techelex.org/prismjs-beautify-wordpress-code/#manual-way-add-code-hig
 
 Sprite Canvas Animations
 https://gka.github.io/canvid/
+
+Appear JS
+http://creativelive.github.io/appear/
